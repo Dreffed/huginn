@@ -156,6 +156,17 @@ The Presto sits on your desk and does the same — it observes your world and su
 
 ---
 
+## Documentation
+
+| Document | Description |
+|---|---|
+| [Project Spec](SPEC.md) | Full specification — screens, layouts, API contract, error states |
+| [Design Plan](docs/planning/design-plan.md) | Phased delivery plan with acceptance criteria and risk register |
+| [File Manifest](docs/planning/file-manifest.md) | Every file to be created, mapped to delivery phase |
+| [Deploying to Presto](docs/manuals/deploying-to-presto.md) | How to flash firmware, deploy code, and troubleshoot the device |
+
+---
+
 ## Future Enhancements
 
 - Spotify now-playing screen
